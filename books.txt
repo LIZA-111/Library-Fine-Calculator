@@ -1,0 +1,10 @@
+B2007,Midnight's Children,480.00
+B2002,Grandma's Bag Of Stories,300.00
+B2009,The Palace Of Illusions,350.00
+B2001,The Great Gatsby,450.00
+B2010,Train to Pakistan,290.00
+B2005,The God of Small Things,410.00
+B2003,To Kill a Mockingbird,375.50
+B2008,The White Tiger,390.00
+B2006,The Story of One Indian Girl,280.00
+B2004,The Catcher in the Rye,320.00
